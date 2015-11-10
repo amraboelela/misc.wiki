@@ -1,0 +1,94 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXFileReference section */
+		F522066F19A6AE6700A96AA4 /* Home.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = Home.md; sourceTree = "<group>"; };
+		F52206A119A6AEC400A96AA4 /* Developing.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = Developing.md; sourceTree = "<group>"; };
+		F52206A919A6AEC400A96AA4 /* Git.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = Git.md; sourceTree = "<group>"; };
+		F5EE5A881A71C68A00EDA5E5 /* Awk.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Awk.md; sourceTree = "<group>"; };
+		F5EE5A9E1A71C68A00EDA5E5 /* Sed.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Sed.md; sourceTree = "<group>"; };
+		F5EE5A9F1A71C68A00EDA5E5 /* Tr.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Tr.md; sourceTree = "<group>"; };
+		F5EE5AA21A71C68A00EDA5E5 /* Vim.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Vim.md; sourceTree = "<group>"; };
+		F5EE5AA31A71C68A00EDA5E5 /* Xargs.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Xargs.md; sourceTree = "<group>"; };
+		F5F74C971BF1A4D6006CC21F /* Install.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Install.md; sourceTree = "<group>"; };
+		F5F74C981BF1A4D6006CC21F /* Json.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Json.md; sourceTree = "<group>"; };
+		F5F74C991BF1A4D6006CC21F /* Svn.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Svn.md; sourceTree = "<group>"; };
+		F5F74C9A1BF1A4D6006CC21F /* Video.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Video.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		F522066819A6AE3600A96AA4 = {
+			isa = PBXGroup;
+			children = (
+				F5F74C971BF1A4D6006CC21F /* Install.md */,
+				F5F74C981BF1A4D6006CC21F /* Json.md */,
+				F5F74C991BF1A4D6006CC21F /* Svn.md */,
+				F5F74C9A1BF1A4D6006CC21F /* Video.md */,
+				F5EE5A881A71C68A00EDA5E5 /* Awk.md */,
+				F52206A119A6AEC400A96AA4 /* Developing.md */,
+				F52206A919A6AEC400A96AA4 /* Git.md */,
+				F522066F19A6AE6700A96AA4 /* Home.md */,
+				F5EE5A9E1A71C68A00EDA5E5 /* Sed.md */,
+				F5EE5A9F1A71C68A00EDA5E5 /* Tr.md */,
+				F5EE5AA21A71C68A00EDA5E5 /* Vim.md */,
+				F5EE5AA31A71C68A00EDA5E5 /* Xargs.md */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXProject section */
+		F522066919A6AE3600A96AA4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0510;
+			};
+			buildConfigurationList = F522066C19A6AE3600A96AA4 /* Build configuration list for PBXProject "wiki" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = F522066819A6AE3600A96AA4;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		F522066D19A6AE3600A96AA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		F522066E19A6AE3600A96AA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F522066C19A6AE3600A96AA4 /* Build configuration list for PBXProject "wiki" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F522066D19A6AE3600A96AA4 /* Debug */,
+				F522066E19A6AE3600A96AA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F522066919A6AE3600A96AA4 /* Project object */;
+}

@@ -1,1 +1,3 @@
-Welcome to the misc wiki!
+* [[Install]]
+* [[Developing]]
+* [[Video]]
