@@ -1,15 +1,15 @@
 Parent page: [[Home]]
 
-==Source Control==
+## Source Control
 * [[svn]]
 * [[git]]
 
-==Linux==
+## Linux
 * [[vim]]
 * [[sed]]
 * [[tr]]
 * [[xargs]]
 * [[awk]]
 
-==Other==
+## Other
 * [[JSON]]
