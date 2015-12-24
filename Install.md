@@ -47,10 +47,13 @@ Parent page: [[Home]]
 
   * Add:
 
-        alias lh='ls -ltrh'
-        alias ll='ls -l'
-        alias la='ls -a'
-        export EDITOR="vim"
+        `alias lh='ls -ltrh'`
+
+        `alias ll='ls -l'`
+
+        `alias la='ls -a'`
+
+        `export EDITOR="vim"`
 
   * Run:
 
