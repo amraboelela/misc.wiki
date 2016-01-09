@@ -17,18 +17,6 @@ Parent page: [[Home]]
         mplayer gxine gnome-alsamixer
         lsb-core 
 
-* Arabic font:
-
-        sudo apt-get install ttf-arabeyes xfonts-intl-arabic ttf-kacst msttcorefonts
-
-* Install hp driver:
-
-        ~$ sudo aptitude install -y python-all-dev libcups2-dev libusb-dev libtool libcupsimage2-dev
-
-    * Don't use sudo:
-
-         /hd/install/ubuntu$ ./hplip-3.10.9.run
-
 ##Settings
 * Set no need to put password when using sudo:
 
@@ -68,6 +56,14 @@ Parent page: [[Home]]
   * Run:
 
         $ sudo chmod 777 mount
+
+##Setup prayer
+
+    $ crontab -e
+
+* Add this line:
+
+    0 0 * * ~/misc/shell/prayer/prayer.sh
 
 ###Hamachi
 
