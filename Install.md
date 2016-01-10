@@ -57,11 +57,15 @@ Parent page: [[Home]]
 
         $ sudo chmod 777 mount
 
-  * Setup git
+* Setup git
+* Clone misc project:
+
+    `~$ git clone git@github.com:amraboelela/misc.git`
+    `~$ git clone git@github.com:amraboelela/misc.wiki.git`
 
 ##Setup prayer
 
-    ~$ git clone git@github.com:amraboelela/misc.git
+
     $ crontab -e
 
 * Add this line:
