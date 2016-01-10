@@ -71,7 +71,7 @@ Parent page: [[Home]]
 
 * Add this line:
 
-    0 0 * * ~/misc/shell/prayer/prayer.sh
+    0 0 * * * ~/misc/shell/prayer/prayer.sh
 
 ###Hamachi
 
