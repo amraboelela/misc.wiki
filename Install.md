@@ -57,8 +57,11 @@ Parent page: [[Home]]
 
         $ sudo chmod 777 mount
 
+  * Setup git
+
 ##Setup prayer
 
+    ~$ git clone git@github.com:amraboelela/misc.git
     $ crontab -e
 
 * Add this line:
